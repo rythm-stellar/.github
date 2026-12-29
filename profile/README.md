@@ -9,8 +9,8 @@ tokens and no liquidity pools.
 
 **What makes it Stellar-first**
 
-- Any Stellar wallet: Freighter, xBull, Albedo, LOBSTR, Hana and Ledger, plus mobile wallets over WalletConnect.
-- No XLM needed: fee-bump transactions and sponsored reserves let Rythm cover network fees and trustline reserves.
+- Any Stellar wallet: Varial (formerly Freighter), xBull, Albedo, LOBSTR, Hana and Rabet, plus phone wallets over WalletConnect.
+- No XLM needed (coming next): fee-bump transactions and sponsored reserves let Rythm cover network fees and trustline reserves.
 - Non-custodial: Circle attests the recipient, so no one in the middle can redirect a transfer.
 
 **Repositories**
